@@ -1,0 +1,564 @@
+{
+  "name": "东方国风地图通用底件库",
+  "version": "1.0.0",
+  "style": "浅绛淡彩水墨 · 21 张主底件 + 5 张辅助底件 webp",
+  "description": "跨小说的通用底件层：网页素材随技能包内置；小说专名、势力与坐标由书目录的档案管理。",
+  "canvas": [
+    640,
+    640
+  ],
+  "pivot_default": [
+    0.5,
+    0.875
+  ],
+  "view": "平视偏俯15–25度，非等距透视",
+  "light": "top-left",
+  "license": "随本项目分发，适用 Apache License 2.0。",
+  "assets": [
+    {
+      "id": "terrain_far_02",
+      "name": "远山·叠嶂",
+      "file": "resource_terrain_far_02.webp",
+      "type": "terrain",
+      "tags": [
+        "terrain",
+        "mountain",
+        "far",
+        "horizon"
+      ],
+      "web": true,
+      "bytes": 76324,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "terrain_peak_01",
+      "name": "主峰·孤峰",
+      "file": "resource_terrain_peak_01.webp",
+      "type": "terrain",
+      "tags": [
+        "terrain",
+        "mountain",
+        "peak"
+      ],
+      "web": true,
+      "bytes": 93046,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "terrain_peak_02",
+      "name": "主峰·双峰",
+      "file": "resource_terrain_peak_02.webp",
+      "type": "terrain",
+      "tags": [
+        "terrain",
+        "mountain",
+        "peak"
+      ],
+      "web": true,
+      "bytes": 139404,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "terrain_ridge_01",
+      "name": "山脊·横岭",
+      "file": "resource_terrain_ridge_01.webp",
+      "type": "terrain",
+      "tags": [
+        "terrain",
+        "mountain",
+        "ridge"
+      ],
+      "web": true,
+      "bytes": 36478,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "terrain_slope_01",
+      "name": "坡脚·缓坡",
+      "file": "resource_terrain_slope_01.webp",
+      "type": "terrain",
+      "tags": [
+        "terrain",
+        "mountain",
+        "slope"
+      ],
+      "web": true,
+      "bytes": 80248,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "water_cloud_01",
+      "name": "云雾·一",
+      "file": "resource_water_cloud_01.webp",
+      "type": "water",
+      "tags": [
+        "water",
+        "cloud",
+        "mist"
+      ],
+      "web": true,
+      "bytes": 116156,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "water_bank_02",
+      "name": "水岸·曲岸",
+      "file": "resource_water_bank_02.webp",
+      "type": "water",
+      "tags": [
+        "water",
+        "bank",
+        "coast"
+      ],
+      "web": true,
+      "bytes": 89754,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "arch_sect_gate_01",
+      "name": "山门",
+      "file": "resource_arch_sect_gate_01.webp",
+      "type": "architecture",
+      "tags": [
+        "architecture",
+        "sect",
+        "gate"
+      ],
+      "web": true,
+      "bytes": 159604,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "arch_city_wall_01",
+      "name": "城郭",
+      "file": "resource_arch_city_wall_01.webp",
+      "type": "architecture",
+      "tags": [
+        "architecture",
+        "city",
+        "wall"
+      ],
+      "web": true,
+      "bytes": 66522,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "arch_pass_01",
+      "name": "关隘",
+      "file": "resource_arch_pass_01.webp",
+      "type": "architecture",
+      "tags": [
+        "architecture",
+        "pass",
+        "fort"
+      ],
+      "web": true,
+      "bytes": 178932,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "arch_cave_01",
+      "name": "洞府",
+      "file": "resource_arch_cave_01.webp",
+      "type": "architecture",
+      "tags": [
+        "architecture",
+        "cave",
+        "dwelling"
+      ],
+      "web": true,
+      "bytes": 159482,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "arch_village_01",
+      "name": "村落",
+      "file": "resource_arch_village_01.webp",
+      "type": "architecture",
+      "tags": [
+        "architecture",
+        "village"
+      ],
+      "web": true,
+      "bytes": 119366,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "veg_dead_tree_01",
+      "name": "枯树",
+      "file": "resource_veg_dead_tree_01.webp",
+      "type": "vegetation",
+      "tags": [
+        "vegetation",
+        "dead-tree"
+      ],
+      "web": true,
+      "bytes": 146194,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        640,
+        640
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "geo_l1_continent_ink_01",
+      "name": "大陆底形",
+      "file": "resource_geo_l1_continent_ink_01.webp",
+      "type": "base",
+      "tags": [
+        "base",
+        "continent"
+      ],
+      "web": true,
+      "bytes": 105508,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        1000,
+        667
+      ],
+      "role": "land",
+      "media": "webp"
+    },
+    {
+      "id": "geo_l1_continent_arid_01",
+      "name": "荒原底形",
+      "file": "resource_geo_l1_continent_arid_01.webp",
+      "type": "base",
+      "tags": [
+        "base",
+        "continent"
+      ],
+      "web": true,
+      "bytes": 151640,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        1000,
+        667
+      ],
+      "role": "arid",
+      "media": "webp"
+    },
+    {
+      "id": "geo_l1_ocean_field_01",
+      "name": "海面底形",
+      "file": "resource_geo_l1_ocean_field_01.webp",
+      "type": "base",
+      "tags": [
+        "base",
+        "ocean"
+      ],
+      "web": true,
+      "bytes": 206176,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        1000,
+        667
+      ],
+      "role": "sea",
+      "media": "webp"
+    },
+    {
+      "id": "geo_l1_realm_void_01",
+      "name": "异界底形",
+      "file": "resource_geo_l1_realm_void_01.webp",
+      "type": "base",
+      "tags": [
+        "base",
+        "realm"
+      ],
+      "web": true,
+      "bytes": 198292,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        1000,
+        667
+      ],
+      "role": "void",
+      "media": "webp"
+    },
+    {
+      "id": "geo_l3_market_01",
+      "name": "集市",
+      "file": "resource_geo_l3_market_01.webp",
+      "type": "stamp",
+      "tags": [
+        "stamp",
+        "settlement"
+      ],
+      "web": true,
+      "bytes": 131130,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        768,
+        768
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "geo_l3_island_rock_01",
+      "name": "岩岛",
+      "file": "resource_geo_l3_island_rock_01.webp",
+      "type": "stamp",
+      "tags": [
+        "stamp",
+        "island"
+      ],
+      "web": true,
+      "bytes": 241284,
+      "pivot": [
+        0.5,
+        0.78
+      ],
+      "size": [
+        768,
+        768
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "geo_l3_island_reef_01",
+      "name": "礁岛",
+      "file": "resource_geo_l3_island_reef_01.webp",
+      "type": "stamp",
+      "tags": [
+        "stamp",
+        "island"
+      ],
+      "web": true,
+      "bytes": 96382,
+      "pivot": [
+        0.5,
+        0.78
+      ],
+      "size": [
+        768,
+        768
+      ],
+      "media": "webp"
+    },
+    {
+      "id": "geo_l4_grand_hall_01",
+      "name": "大型殿宇",
+      "file": "resource_geo_l4_grand_hall_01.webp",
+      "type": "stamp",
+      "tags": [
+        "stamp",
+        "architecture"
+      ],
+      "web": true,
+      "bytes": 122484,
+      "pivot": [
+        0.5,
+        0.875
+      ],
+      "size": [
+        768,
+        768
+      ],
+      "media": "webp"
+    }
+  ],
+  "support_assets": [
+    {
+      "id": "ui_paper_ornate",
+      "name": "空白纸底",
+      "file": "resource_ui_paper_ornate.webp",
+      "type": "support",
+      "tags": [
+        "paper",
+        "frame",
+        "background"
+      ],
+      "web": true,
+      "bytes": 194164,
+      "size": [
+        1920,
+        1080
+      ],
+      "role": "paper"
+    },
+    {
+      "id": "water_sea_01",
+      "name": "海面纹理",
+      "file": "resource_water_sea_01.webp",
+      "type": "support",
+      "tags": [
+        "water",
+        "sea",
+        "texture"
+      ],
+      "web": true,
+      "bytes": 173778,
+      "size": [
+        640,
+        640
+      ],
+      "role": "seaTexture"
+    },
+    {
+      "id": "geo_l3_town_01",
+      "name": "市镇·甲",
+      "file": "resource_geo_l3_town_01.webp",
+      "type": "architecture",
+      "tags": [
+        "town",
+        "settlement"
+      ],
+      "web": true,
+      "bytes": 138760,
+      "pivot": [
+        0.5,
+        0.875
+      ]
+    },
+    {
+      "id": "geo_l3_town_02",
+      "name": "市镇·乙",
+      "file": "resource_geo_l3_town_02.webp",
+      "type": "architecture",
+      "tags": [
+        "town",
+        "settlement"
+      ],
+      "web": true,
+      "bytes": 192132,
+      "pivot": [
+        0.5,
+        0.875
+      ]
+    },
+    {
+      "id": "geo_l4_plinth_01",
+      "name": "殿前石阶",
+      "file": "resource_geo_l4_plinth_01.webp",
+      "type": "architecture",
+      "tags": [
+        "plinth",
+        "architecture"
+      ],
+      "web": true,
+      "bytes": 132844,
+      "pivot": [
+        0.5,
+        0.875
+      ]
+    }
+  ],
+  "raster_count": 26,
+  "web_asset_count": 26
+}

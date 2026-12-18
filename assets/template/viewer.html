@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拆书画骨 · 小说设定地图集</title>
+<style>/*__ATLAS_CSS__*/</style>
+</head>
+<body>
+
+<!-- 图标：全部内联线稿，随页面分发，不依赖外部图标文件 -->
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="i-home" viewBox="0 0 20 20"><path d="M3 9.2 10 3.4l7 5.8v7.2H12v-4.4H8v4.4H3z"/></symbol>
+  <symbol id="i-graph" viewBox="0 0 20 20"><circle cx="4.6" cy="6" r="1.9"/><circle cx="15.4" cy="5.4" r="1.9"/><circle cx="10" cy="14.8" r="2.2"/><path d="M6.4 7 8.8 12.6M13.8 6.8 11.2 12.6M6.6 5.8h6.8"/></symbol>
+  <symbol id="i-wiki" viewBox="0 0 20 20"><path d="M4.8 3.2h6.4L15.2 7v9.2a.8.8 0 0 1-.8.8H5.6a.8.8 0 0 1-.8-.8V4a.8.8 0 0 1 .8-.8z"/><path d="M11 3.4v3.6h3.6M7 10.8h6M7 13.6h6"/></symbol>
+  <symbol id="i-geo" viewBox="0 0 20 20"><path d="M10 17.4c3.1-3.4 4.7-5.9 4.7-8.2a4.7 4.7 0 0 0-9.4 0c0 2.3 1.6 4.8 4.7 8.2z"/><circle cx="10" cy="9.1" r="1.7"/></symbol>
+  <symbol id="i-map" viewBox="0 0 20 20"><path d="M2.8 6.3 7.6 4.5v9.3l-4.8 1.8zM7.6 4.5l4.8 1.8v9.3l-4.8-1.8zM12.4 6.3l4.8-1.8v9.3l-4.8 1.8z"/></symbol>
+  <symbol id="i-power" viewBox="0 0 20 20"><path d="M5 17.4V3.2M5 4.4h10l-2 3 2 3H5"/></symbol>
+  <symbol id="i-rhythm" viewBox="0 0 20 20"><path d="M2.4 10.6h3.2l1.7-5 2.7 9.2 2.3-6.6 1.5 2.4h3.8"/></symbol>
+  <symbol id="i-realms" viewBox="0 0 20 20"><path d="M2.6 16.6h14.8M4.4 16.6v-3.8h3.8V9h3.8V5.2h3.8"/></symbol>
+  <symbol id="i-foreshadow" viewBox="0 0 20 20"><path d="M5.8 3.4h8.4M5.8 16.6h8.4M7 3.4c0 3.6 6 3.9 6 6.6s-6 3-6 6.6M13 3.4c0 3.6-6 3.9-6 6.6s6 3 6 6.6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 20 20"><path d="M10 3.4 17.2 16H2.8z"/><path d="M10 8.4v3.4M10 13.9v.1"/></symbol>
+  <symbol id="i-close" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></symbol>
+  <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.8" cy="8.8" r="5"/><path d="M12.6 12.6 17 17"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M13.5 6.5 11.5 11.5 6.5 13.5 8.5 8.5z"/></symbol>
+  <symbol id="i-character" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2"/><path d="M3.8 17c.6-3.4 3.2-5 6.2-5s5.6 1.6 6.2 5"/></symbol>
+  <symbol id="i-org" viewBox="0 0 20 20"><path d="M10 2.8 17 6v8l-7 3.2L3 14V6z"/><path d="M3 6l7 3.2L17 6M10 9.2v8"/></symbol>
+  <symbol id="i-item" viewBox="0 0 20 20"><path d="M10 2.6 16.4 7v6L10 17.4 3.6 13V7z"/><path d="M3.6 7 10 10.6 16.4 7"/></symbol>
+  <symbol id="i-creature" viewBox="0 0 20 20"><path d="M4 14.6c0-4 2.6-7 6-7s6 3 6 7z"/><path d="M7.4 8.2 6 4.4M12.6 8.2 14 4.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 20 20"><rect x="4.6" y="9" width="10.8" height="7.4" rx="1.2"/><path d="M7 9V6.6a3 3 0 0 1 6 0V9"/></symbol>
+</svg>
+
+<nav class="rail" aria-label="全书视图">
+  <a class="rail-seal" href="?" title="回到总览" aria-label="回到总览">
+    <span id="railSeal">志</span><small>卷</small>
+  </a>
+  <div class="rail-name">拆书画骨</div>
+  <div class="tabs" role="tablist" aria-label="视图切换">
+    <button class="tab on" data-view="home" role="tab"><svg class="ic"><use href="#i-home"/></svg><span>总览</span></button>
+    <button class="tab" data-view="graph" role="tab"><svg class="ic"><use href="#i-graph"/></svg><span>图谱</span></button>
+    <button class="tab" data-view="wiki" role="tab"><svg class="ic"><use href="#i-wiki"/></svg><span>百科</span></button>
+    <button class="tab" data-view="geo" role="tab"><svg class="ic"><use href="#i-geo"/></svg><span>地点志</span></button>
+    <button class="tab" data-view="map" role="tab"><svg class="ic"><use href="#i-map"/></svg><span>地图</span></button>
+    <button class="tab" data-view="power" role="tab"><svg class="ic"><use href="#i-power"/></svg><span>版图</span></button>
+    <button class="tab" data-view="rhythm" role="tab"><svg class="ic"><use href="#i-rhythm"/></svg><span>节奏</span></button>
+    <button class="tab" data-view="realms" role="tab"><svg class="ic"><use href="#i-realms"/></svg><span>境界</span></button>
+    <button class="tab" data-view="foreshadow" role="tab"><svg class="ic"><use href="#i-foreshadow"/></svg><span>伏笔</span><i class="dot" id="fsDot" hidden></i></button>
+  </div>
+  <div class="rail-foot">
+    <button class="rail-btn" id="safetyToggle" type="button" title="切换文字安全档">文字档</button>
+  </div>
+</nav>
+
+<header class="head">
+  <div class="brand">
+    <h1 id="title">小说设定地图集</h1>
+    <span class="tag" id="tag">正在加载</span>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="search">
+    <svg class="ic"><use href="#i-search"/></svg>
+    <input type="search" id="search" placeholder="搜索人物 / 地点 / 伏笔" autocomplete="off">
+  </div>
+</header>
+
+<div id="readerBar" class="reader">
+  <span class="reader-label">阅读进度</span>
+  <button id="cutoffPrev" class="step" type="button" title="向前 10 章">−10</button>
+  <input id="cutoff" type="range" min="1" max="1" value="1" step="1">
+  <button id="cutoffNext" class="step" type="button" title="向后 10 章">+10</button>
+  <b id="cutoffLabel">第 1 章</b>
+  <button id="cutoffAll" class="all" type="button" title="跳到已分析的最新一章">已分析</button>
+  <span id="readerHint" class="reader-hint">只显示当前进度之前的人物、地点、关系和地图层</span>
+</div>
+
+<div id="searchPanel" class="search-panel" hidden></div>
+
+<main>
+  <section id="home" class="view">
+    <div id="homeBody"></div>
+    <div class="home-entries" id="homeEntries">
+      <div class="card home-entry" data-home-view="map">
+        <div class="hc-k">地图</div><div class="hc-n">示意舆图：区域、节点、路线与景物</div>
+      </div>
+      <div class="card home-entry" data-home-view="foreshadow">
+        <div class="hc-k">伏笔</div><div class="hc-n">埋设、回收与超期</div>
+      </div>
+      <div class="card home-entry" data-home-view="anomalies">
+        <div class="hc-k">疑点</div><div class="hc-n">数据疑点与待复核项</div>
+      </div>
+      <div class="card home-entry" id="homeGraph">
+        <div class="hc-k">图谱</div><div class="hc-n">人物与势力关系网络</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stage" class="view" hidden>
+    <canvas id="canvas"></canvas>
+    <div id="graphTools" class="graph-tools">
+      <span class="gt-label">范围</span>
+      <button id="scopeCore" class="on" type="button">核心</button>
+      <button id="scopeAll" type="button">全部</button>
+      <select id="groupFilter" title="只看某个势力"></select>
+    </div>
+    <div id="legend" class="legend"></div>
+    <button id="legendToggle" class="legend-toggle" type="button" aria-controls="legend" aria-expanded="false">图例</button>
+    <div id="hint" class="hint">拖拽节点 · 滚轮缩放 · 悬停连线看关系 · 点击查看</div>
+  </section>
+
+  <section id="wiki" class="view" hidden></section>
+  <section id="geo" class="view" hidden></section>
+
+  <section id="map" class="view" hidden>
+    <div class="map-toolbar">
+      <label class="map-field">层<select id="mapLayerSel"></select></label>
+      <label class="map-field">时态<select id="mapSliceSel"></select></label>
+      <div class="map-modes" role="group" aria-label="地图模式">
+        <button class="on" data-map-mode="map2d" type="button">示意</button>
+        <button data-map-mode="m2" type="button">分级</button>
+        <button data-map-mode="topo" type="button">结构</button>
+      </div>
+      <label class="map-check"><input type="checkbox" id="mapPoliticalToggle" checked>势力面</label>
+      <div class="map-zoom">
+        <button id="mapZoomOut" type="button" title="缩小">−</button>
+        <span id="mapZoomValue">100%</span>
+        <button id="mapZoomIn" type="button" title="放大">+</button>
+      </div>
+      <button id="mapZoom" type="button" title="复位">复位</button>
+      <button id="mapEditToggle" type="button" title="调整摆位">调整</button>
+      <button id="mapEditSave" type="button" hidden>保存</button>
+      <button id="mapEditReset" type="button" hidden>还原</button>
+    </div>
+    <div class="map-body">
+      <div id="mapStage" class="map-stage">
+        <canvas id="mapCanvas"></canvas>
+        <div id="mapFallback" class="map-fallback" hidden></div>
+        <div id="mapNote" class="map-note"></div>
+      </div>
+      <aside id="mapLegend" class="map-legend"></aside>
+    </div>
+    <div id="mapInspector" class="map-inspector" hidden>
+      <label>层<input id="miLayer" type="text"></label>
+      <label>景物<input id="miStamp" type="text"></label>
+      <label>附着<input id="miAttach" type="text"></label>
+      <button id="miRemoveStamp" type="button">移除景物</button>
+    </div>
+    <div id="mapTray" class="map-tray">
+      <div id="mapTrayHead" class="map-tray-head"></div>
+      <div id="mapTrayBody" class="map-tray-body"></div>
+    </div>
+    <div id="mapDrawer" class="map-drawer" hidden>
+      <div class="map-drawer-head">
+        <button id="mapDetailBack" type="button">返回</button>
+        <button id="mapDetailLocate" type="button">定位</button>
+        <button id="mapDetailPng" type="button">导出</button>
+        <button id="mapDetailClose" type="button" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+      <canvas id="mapDetailCanvas"></canvas>
+      <div id="mapDetailBody" class="map-drawer-body"></div>
+    </div>
+    <div id="mapFooter" class="map-footer"></div>
+  </section>
+
+  <section id="power" class="view" hidden>
+    <div class="power-tools">
+      <span class="gt-label">范围</span>
+      <button class="on" data-power-scope="all" type="button">全部</button>
+      <button data-power-scope="owned" type="button">仅归属</button>
+    </div>
+    <div id="powerBody"></div>
+  </section>
+  <section id="rhythm" class="view" hidden></section>
+  <section id="realms" class="view" hidden></section>
+  <section id="foreshadow" class="view" hidden></section>
+  <section id="anomalies" class="view" hidden></section>
+</main>
+
+<div id="viewLoading" class="loading" hidden>正在加载该视图所需的数据…</div>
+
+<aside id="panel" class="panel" hidden>
+  <button id="panelClose" class="panel-close" type="button" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+  <div id="panelBody" class="panel-body"></div>
+</aside>
+
+<script src="./data.js"></script>
+<script>/*__ATLAS_JS__*/</script>
+</body>
+</html>
